@@ -1,0 +1,8 @@
+{
+    "usuarioValido": {
+        "nombre": "Juan",
+        "apellido": "Perez",
+        "email": "juanper@mail.com",
+        "password": "123456789"
+    }
+}
